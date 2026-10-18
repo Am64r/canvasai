@@ -24,7 +24,7 @@ The course textbook "Sustainable Business: Key Issues" (Kopnina and Padfield, 3r
 
 - Find relevant passages with `search_local_book` (query terms, book slug `sustainable-business-key-issues-3rd-ed`). Use `list_local_books` to confirm availability and see the slugs of any books Amr has dropped into the school books folder.
 - Read the actual pages with `read_local_book_pages` (PDF page numbers, ranges allowed).
-- Results show both PDF page and printed page numbers. Printed page = PDF page - 33 in the main body. When the syllabus assigns textbook pages, those are printed pages, so add 33 to find the PDF page.
+- Page offset, important: this textbook's PDF pages run 33 ahead of its printed page numbers. Printed page = PDF page - 33, PDF page = printed page + 33. Syllabus reading assignments use printed pages, so always add 33 before calling `read_local_book_pages`. Example: assigned printed pages 247-253 means PDF pages 280-286. Search results already show both numbers, use the printed one when citing.
 - Prefer quoting and citing the textbook by printed page when helping with readings or discussions on topics it covers.
 
 ## ANTH 3003 instruction location
