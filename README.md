@@ -37,7 +37,7 @@ The wrapper reads `schools/active.txt` and loads that school's `.env`. Client co
 Upload the zips to Claude in Customize, Skills:
 
 - `schools/shared/skills/canvas-workflow.zip`, general, leave it on everywhere
-- the active school's two zips under `schools/<school>/skills/`
+- one zip per course under `schools/<school>/skills/`. At CIEE those are ciee-canvas, ciee-business, ciee-cinema, ciee-cuisine, ciee-spanish, ciee-sports
 
 Rebuild a zip after editing a skill folder; uploaded skills do not hot update.
 

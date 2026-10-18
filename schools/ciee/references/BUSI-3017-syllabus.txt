@@ -382,57 +382,7 @@ Academic integrity is essen&al to a posi&ve and inclusive teaching and learning 
 are expected to complete coursework responsibili&es with fairness, respect, and honesty. Failure to do so 
 by seeking unfair advantage over others or misrepresen&ng someone else’s work as your own can result 
 in grade penal&es or disciplinary ac&on. See the CIEE Student Academic Manual for further informa&on 
-on academic integrity.  
-AI POLICIES AND GUIDELINES FOR RESPONSIBLE AI USE 
-In this course, you are allowed to use AI to Support Your Learning, Not Replace It: Gen AI should 
-NEVER replace your cri=cal thinking, learning, or original wri=ng in this course. 
-For example, it can be a tool for genera=ng ideas, organizing your draF, improving clarity or 
-conciseness, and ﬁnding cita=ons (double-check them!). S=ll, it should not do cri=cal 
-thinking/crea=ng/wri=ng for you. 
- 
-In this course, you cannot use AI in the produc=on of ﬁnal deliverables, such as post discussions, 
-essays, or reports. 
- 
-Guidelines: 
-o Only use Gen AI when permiOed: Follow the speciﬁc genera=ve AI instruc=ons included 
-in each assignment.  
-o Do not assume all wri=ng tasks allow AI use: some assignments do not allow ANY use for 
-our class. 
-o When allowed and if you used gen AI, acknowledge and Cite All Gen AI Contribu=ons: 
-o Include an Appendix at the end of your assignment with the following: 
-1. The name of the plaUorm used (e.g., ChatGPT 4.0) 
-2. The exact prompt you entered 
-3. The raw AI output (its answers) 
-4. Any itera=ons and new AI output 
-5. Explain how and why you used the output 
- 
-How to cite AI contribu/ons in this course. 
-o Cite AI-generated content in your text as follows:  
-§ Word-for-word content: (ChatGPT 4.0 WFW) 
-§ Paraphrased content: (ChatGPT 4.0 PAR) 
-§ Do not use quota=on marks for AI-generated content, but in-text cita=ons are required. 
-o When you do NOT need to cite AI 
-§ Brainstorming ideas 
-
- 8 
-§ Organizing or outlining 
-§ Proofreading or grammar/spellchecking 
-o End Every Gen AI-Aided Assignment with a Personal Reﬂec=on 
-§ AFer the Appendix, include a 100-word minimum reﬂec=on, wriOen en=rely by you (no 
-AI assistance). In this reﬂec=on, discuss: 
-§ How AI contributed to your process 
-§ What the AI helped you learn, and where it fell short 
-§ How has this process helped you beOer understand wri=ng and course content 
-§ This reﬂec=on is graded for insight, honesty, and depth 
- 
-REMEMBER: This policy is only for (GI) BUSI 3017 during this speciﬁc semester with this speciﬁc 
-professor (Dr. Arís=des P. Carrillo-Fernández). Your other classes have their own Gen AI policy.  
-Do not assume other professors will allow or tolerate the use of AI, even if it's encouraged here. 
-You may not use this policy as a defense for using AI in another course. 
-Unacknowledged or improperly cited use of AI will be considered plagiarism. 
-If you are unsure about how or whether to use AI for a speciﬁc assignment, ask (>72h of 
-submission deadline) before you submit. Using AI incorrectly can result in a viola=on of the 
-academic integrity policy. 
+on academic integrity. AI is allowed in assignments.
  
 N.B. Course Schedule and co-curriculars are subject to change. The ﬁnal dura/on and 
 distribu/on of content and assignments will be determined and presented to students at the 
