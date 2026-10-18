@@ -1,0 +1,7 @@
+schools/*/.env
+canvas-mcp/.env
+__pycache__/
+*.pdf
+**/skills/*.zip
+schools/*/references/books/.index/
+.DS_Store

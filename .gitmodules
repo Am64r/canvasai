@@ -1,0 +1,3 @@
+[submodule "canvas-mcp"]
+	path = canvas-mcp
+	url = https://github.com/vishalsachdev/canvas-mcp.git

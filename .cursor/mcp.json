@@ -1,0 +1,18 @@
+{
+  "mcpServers": {
+    "canvas": {
+      "command": "/Users/amr/canvasai/run-canvas-mcp.sh",
+      "args": []
+    },
+    "youtube-transcript": {
+      "command": "/Users/amr/.nvm/versions/node/v20.20.0/bin/npx",
+      "args": [
+        "-y",
+        "@jordanchoi/mcp-server-youtube-transcript"
+      ],
+      "env": {
+        "PATH": "/opt/homebrew/bin:/Users/amr/.nvm/versions/node/v20.20.0/bin:/usr/local/bin:/usr/bin:/bin:/usr/sbin:/sbin"
+      }
+    }
+  }
+}
