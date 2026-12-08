@@ -1,0 +1,15 @@
+{
+  "mcpServers": {
+    "canvas": {
+      "command": "/path/to/canvasai/run-canvas-mcp.sh",
+      "args": []
+    },
+    "youtube-transcript": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@jordanchoi/mcp-server-youtube-transcript"
+      ]
+    }
+  }
+}

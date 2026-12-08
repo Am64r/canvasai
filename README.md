@@ -21,7 +21,7 @@ canvas-mcp/.venv/bin/pip install -e canvas-mcp -r requirements.txt
 
 Then create `schools/<school>/.env` (see `schools/cornell/env.template` for the shape). Get the token from Canvas: Account, Settings, Approved Integrations, New Access Token. Never commit that file; it is gitignored.
 
-Point Claude Desktop or Cursor at `run-canvas-mcp.sh` as the canvas MCP server. The youtube-transcript server in `claude_desktop_config.json` is optional but recommended.
+Point Claude Desktop or Cursor at `run-canvas-mcp.sh` as the canvas MCP server. Copy `claude_desktop_config.example.json` (Claude Desktop) or `.cursor/mcp.example.json` (Cursor) and replace `/path/to/canvasai` with your clone's absolute path. The real config files are gitignored. The youtube-transcript server is optional but recommended; if your client can't find `npx`, use its absolute path.
 
 ## switching schools
 

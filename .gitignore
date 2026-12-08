@@ -5,3 +5,7 @@ __pycache__/
 **/skills/*.zip
 schools/*/references/books/.index/
 .DS_Store
+
+# Local MCP client configs (machine-specific paths); copy from the *.example.json files
+claude_desktop_config.json
+.cursor/mcp.json
