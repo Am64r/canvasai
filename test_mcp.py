@@ -1,14 +1,15 @@
 import asyncio
+import pathlib
 import sys
 
 from fastmcp import Client
 from fastmcp.client.transports import StdioTransport
 
+SERVER_SCRIPT = pathlib.Path(__file__).resolve().parent / "run-canvas-mcp.sh"
+
 
 async def main() -> None:
-    transport = StdioTransport(
-        command="/Users/amr/canvasai/run-canvas-mcp.sh", args=[]
-    )
+    transport = StdioTransport(command=str(SERVER_SCRIPT), args=[])
     async with Client(transport) as client:
         tools = await client.list_tools()
         names = [t.name for t in tools]

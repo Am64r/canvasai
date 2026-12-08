@@ -1,5 +1,5 @@
 #!/bin/bash
-ROOT="/Users/amr/canvasai"
+ROOT="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
 SCHOOL="$(cat "$ROOT/schools/active.txt" 2>/dev/null || echo ciee)"
 SCHOOL_ENV="$ROOT/schools/$SCHOOL/.env"
 if [ ! -f "$SCHOOL_ENV" ]; then
