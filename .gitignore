@@ -9,3 +9,7 @@ schools/*/references/books/.index/
 # Local MCP client configs (machine-specific paths); copy from the *.example.json files
 claude_desktop_config.json
 .cursor/mcp.json
+
+# Course materials stay local: syllabus text and anything in skill reference folders
+schools/*/references/*.txt
+schools/*/skills/*/references/

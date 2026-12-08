@@ -7,7 +7,7 @@ description: CINE 3001 Spanish Cinema at CIEE Madrid. Use when Amr asks about Sp
 
 Course 33565. Professor Alvarez Guillen. General Canvas procedure lives in the canvas-workflow skill. This skill holds the film schedule and how to study a film in this course.
 
-Full syllabus text is bundled at `references/cine-3001-syllabus.txt`. Read it for grading, assignment requirements, or anything not covered below. Source on Canvas: file 20140265, CINESyllabus_Alvarez Guillen_F26.pdf.
+The full syllabus text is provided locally at `references/cine-3001-syllabus.txt` (kept out of the git repo, added to the skill folder before zipping). Read it for grading, assignment requirements, or anything not covered below. Source on Canvas: file 20140265, CINESyllabus_Alvarez Guillen_F26.pdf. If the local copy is missing, extract it from that file with `extract_course_file_text`.
 
 ## Film schedule
 

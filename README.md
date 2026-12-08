@@ -39,6 +39,8 @@ Upload the zips to Claude in Customize, Skills:
 - `schools/shared/skills/canvas-workflow.zip`, general, leave it on everywhere
 - one zip per course under `schools/<school>/skills/`. At CIEE those are ciee-canvas, ciee-business, ciee-cinema, ciee-cuisine, ciee-spanish, ciee-sports
 
+Some course skills read a syllabus from their `references/` folder. Those files are course materials, so they are gitignored and provided locally: put the syllabus text there before zipping.
+
 Rebuild a zip after editing a skill folder; uploaded skills do not hot update.
 
 Zip from the parent folder so the skill folder is the top level, for example `zip -r canvas-workflow.zip canvas-workflow`.
